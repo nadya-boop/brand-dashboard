@@ -164,7 +164,7 @@ export default function AIChatBot() {
               onKeyPress={handleKeyPress}
               placeholder="Ask about your KFCCC data..."
               className="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:border-transparent"
-              style={{ focusRingColor: '#4CBFB1' }}
+              style={{  }}
               disabled={isLoading}
             />
             <button
